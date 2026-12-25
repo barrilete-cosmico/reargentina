@@ -1,0 +1,296 @@
+{
+  "catalogo": "/catalogo/",
+  "grupos": [
+    {
+      "id": "regiones",
+      "titulo": "Regiones",
+      "mapas": [
+        {
+          "id": "cuyo",
+          "nombre": "Cuyo",
+          "titulo": "Mapa de Cuyo con sus tres provincias y 46 departamentos",
+          "ruta": "/cuyo/",
+          "orden": 10
+        },
+        {
+          "id": "mesopotamia",
+          "nombre": "Mesopotamia",
+          "titulo": "Mapa de la Mesopotamia argentina con sus 59 departamentos",
+          "ruta": "/mesopotamia/",
+          "orden": 20
+        },
+        {
+          "id": "patagonia",
+          "nombre": "Patagonia",
+          "titulo": "Mapa de la Patagonia · Provincias, población y bancas",
+          "ruta": "/patagonia/",
+          "orden": 50
+        },
+        {
+          "id": "noa",
+          "nombre": "NOA",
+          "titulo": "Mapa del NOA · Provincias, población y bancas",
+          "ruta": "/noa/",
+          "orden": 51
+        },
+        {
+          "id": "nea",
+          "nombre": "NEA",
+          "titulo": "Mapa del NEA · Provincias, población y bancas",
+          "ruta": "/nea/",
+          "orden": 52
+        },
+        {
+          "id": "region-pampeana",
+          "nombre": "Región Pampeana",
+          "titulo": "Mapa de la Región Pampeana · Provincias, población y bancas",
+          "ruta": "/region-pampeana/",
+          "orden": 53
+        },
+        {
+          "id": "litoral",
+          "nombre": "Litoral",
+          "titulo": "Mapa del Litoral · Provincias, población y bancas",
+          "ruta": "/litoral/",
+          "orden": 54
+        },
+        {
+          "id": "region-centro",
+          "nombre": "Región Centro",
+          "titulo": "Mapa de la Región Centro · Provincias, población y bancas",
+          "ruta": "/region-centro/",
+          "orden": 55
+        }
+      ]
+    },
+    {
+      "id": "jurisdicciones",
+      "titulo": "Provincias y CABA",
+      "mapas": [
+        {
+          "id": "buenos-aires",
+          "nombre": "Buenos Aires",
+          "titulo": "Mapa de Buenos Aires y sus 135 partidos",
+          "ruta": "/buenos-aires/",
+          "orden": 100
+        },
+        {
+          "id": "caba",
+          "nombre": "CABA",
+          "titulo": "Mapa de CABA y sus 15 comunas",
+          "ruta": "/caba/",
+          "orden": 101
+        },
+        {
+          "id": "catamarca",
+          "nombre": "Catamarca",
+          "titulo": "Mapa de Catamarca y sus 16 departamentos",
+          "ruta": "/catamarca/",
+          "orden": 102
+        },
+        {
+          "id": "chaco",
+          "nombre": "Chaco",
+          "titulo": "Mapa de Chaco y sus 25 departamentos",
+          "ruta": "/chaco/",
+          "orden": 103
+        },
+        {
+          "id": "chubut",
+          "nombre": "Chubut",
+          "titulo": "Mapa de Chubut y sus 15 departamentos",
+          "ruta": "/chubut/",
+          "orden": 104
+        },
+        {
+          "id": "cordoba",
+          "nombre": "Córdoba",
+          "titulo": "Mapa de Córdoba y sus 26 departamentos",
+          "ruta": "/cordoba/",
+          "orden": 105
+        },
+        {
+          "id": "corrientes",
+          "nombre": "Corrientes",
+          "titulo": "Mapa de Corrientes y sus 25 departamentos",
+          "ruta": "/corrientes/",
+          "orden": 106
+        },
+        {
+          "id": "entre-rios",
+          "nombre": "Entre Ríos",
+          "titulo": "Mapa de Entre Ríos y sus 17 departamentos",
+          "ruta": "/entre-rios/",
+          "orden": 107
+        },
+        {
+          "id": "formosa",
+          "nombre": "Formosa",
+          "titulo": "Mapa de Formosa y sus 9 departamentos",
+          "ruta": "/formosa/",
+          "orden": 108
+        },
+        {
+          "id": "jujuy",
+          "nombre": "Jujuy",
+          "titulo": "Mapa de Jujuy y sus 16 departamentos",
+          "ruta": "/jujuy/",
+          "orden": 109
+        },
+        {
+          "id": "la-pampa",
+          "nombre": "La Pampa",
+          "titulo": "Mapa de La Pampa y sus 22 departamentos",
+          "ruta": "/la-pampa/",
+          "orden": 110
+        },
+        {
+          "id": "la-rioja",
+          "nombre": "La Rioja",
+          "titulo": "Mapa de La Rioja y sus 18 departamentos",
+          "ruta": "/la-rioja/",
+          "orden": 111
+        },
+        {
+          "id": "mendoza",
+          "nombre": "Mendoza",
+          "titulo": "Mapa de Mendoza con sus 18 departamentos y población",
+          "ruta": "/mendoza/",
+          "orden": 112
+        },
+        {
+          "id": "misiones",
+          "nombre": "Misiones",
+          "titulo": "Mapa de Misiones y sus 17 departamentos",
+          "ruta": "/misiones/",
+          "orden": 113
+        },
+        {
+          "id": "neuquen",
+          "nombre": "Neuquén",
+          "titulo": "Mapa de Neuquén y sus 16 departamentos",
+          "ruta": "/neuquen/",
+          "orden": 114
+        },
+        {
+          "id": "rio-negro",
+          "nombre": "Río Negro",
+          "titulo": "Mapa de Río Negro y sus 13 departamentos",
+          "ruta": "/rio-negro/",
+          "orden": 115
+        },
+        {
+          "id": "salta",
+          "nombre": "Salta",
+          "titulo": "Mapa de Salta y sus 23 departamentos",
+          "ruta": "/salta/",
+          "orden": 116
+        },
+        {
+          "id": "san-juan",
+          "nombre": "San Juan",
+          "titulo": "Mapa de San Juan y sus 19 departamentos",
+          "ruta": "/san-juan/",
+          "orden": 117
+        },
+        {
+          "id": "san-luis",
+          "nombre": "San Luis",
+          "titulo": "Mapa de San Luis y sus 9 departamentos",
+          "ruta": "/san-luis/",
+          "orden": 118
+        },
+        {
+          "id": "santa-cruz",
+          "nombre": "Santa Cruz",
+          "titulo": "Mapa de Santa Cruz y sus 7 departamentos",
+          "ruta": "/santa-cruz/",
+          "orden": 119
+        },
+        {
+          "id": "santa-fe",
+          "nombre": "Santa Fe",
+          "titulo": "Mapa de Santa Fe y sus 19 departamentos",
+          "ruta": "/santa-fe/",
+          "orden": 120
+        },
+        {
+          "id": "santiago-del-estero",
+          "nombre": "Santiago del Estero",
+          "titulo": "Mapa de Santiago del Estero y sus 27 departamentos",
+          "ruta": "/santiago-del-estero/",
+          "orden": 121
+        },
+        {
+          "id": "tierra-del-fuego",
+          "nombre": "Tierra del Fuego",
+          "titulo": "Mapa de Tierra del Fuego y sus 3 departamentos",
+          "ruta": "/tierra-del-fuego/",
+          "orden": 122
+        },
+        {
+          "id": "tucuman",
+          "nombre": "Tucumán",
+          "titulo": "Mapa de Tucumán y sus 17 departamentos",
+          "ruta": "/tucuman/",
+          "orden": 123
+        }
+      ]
+    },
+    {
+      "id": "urbanas",
+      "titulo": "Áreas urbanas",
+      "mapas": [
+        {
+          "id": "conurbano",
+          "nombre": "Conurbano",
+          "titulo": "Mapa del Conurbano bonaerense con sus 24 partidos y población",
+          "ruta": "/conurbano/",
+          "orden": 40
+        },
+        {
+          "id": "amba",
+          "nombre": "AMBA",
+          "titulo": "Mapa del AMBA con sus 40 partidos y 15 comunas",
+          "ruta": "/amba/",
+          "orden": 200
+        },
+        {
+          "id": "gran-cordoba",
+          "nombre": "Gran Córdoba",
+          "titulo": "Mapa del Gran Córdoba y sus 2 departamentos",
+          "ruta": "/gran-cordoba/",
+          "orden": 201
+        },
+        {
+          "id": "gran-mendoza",
+          "nombre": "Gran Mendoza",
+          "titulo": "Mapa del Gran Mendoza y sus 6 departamentos",
+          "ruta": "/gran-mendoza/",
+          "orden": 202
+        },
+        {
+          "id": "gran-rosario",
+          "nombre": "Gran Rosario",
+          "titulo": "Mapa del Gran Rosario y sus 2 departamentos",
+          "ruta": "/gran-rosario/",
+          "orden": 203
+        }
+      ]
+    }
+  ],
+  "destacados": [
+    {
+      "ruta": "/conurbano/",
+      "titulo": "Separar el Conurbano"
+    },
+    {
+      "ruta": "/mesopotamia/",
+      "titulo": "Unir la Mesopotamia"
+    }
+  ],
+  "guia": {
+    "ruta": "/regiones/",
+    "titulo": "Mapa de las regiones de Argentina"
+  }
+}
